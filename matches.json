@@ -1,0 +1,3496 @@
+[
+  {
+    "productA_id": "4657853B_54",
+    "productA_article_number": "4657853B",
+    "productA_pzn": "18746384",
+    "productA_product_number": "",
+    "productB_id": "_19",
+    "productB_article_number": "",
+    "productB_pzn": "03087125",
+    "productB_product_number": "300600",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4657853B_54",
+    "productA_article_number": "4657853B",
+    "productA_pzn": "18746384",
+    "productA_product_number": "",
+    "productB_id": "_41",
+    "productB_article_number": "",
+    "productB_pzn": "11612752",
+    "productB_product_number": "303175",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 1.0,
+    "explanation": "Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4657543B_55",
+    "productA_article_number": "4657543B",
+    "productA_pzn": "18746510",
+    "productA_product_number": "",
+    "productB_id": "_24",
+    "productB_article_number": "",
+    "productB_pzn": "07664080",
+    "productB_product_number": "301156",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 21G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "9186158B_56",
+    "productA_article_number": "9186158B",
+    "productA_pzn": "18746390",
+    "productA_product_number": "",
+    "productB_id": "_18",
+    "productB_article_number": "",
+    "productB_pzn": "03086982",
+    "productB_product_number": "300400",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 25G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4657527B_57",
+    "productA_article_number": "4657527B",
+    "productA_pzn": "18746527",
+    "productA_product_number": "",
+    "productB_id": "_23",
+    "productB_article_number": "",
+    "productB_pzn": "03086930",
+    "productB_product_number": "304432",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 21G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4665503B_59",
+    "productA_article_number": "4665503B",
+    "productA_pzn": "18746533",
+    "productA_product_number": "",
+    "productB_id": "_22",
+    "productB_article_number": "",
+    "productB_pzn": "03087088",
+    "productB_product_number": "301155",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 21G match; Length ~50.0mm / 50.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4657667B_62",
+    "productA_article_number": "4657667B",
+    "productA_pzn": "18746421",
+    "productA_product_number": "",
+    "productB_id": "_21",
+    "productB_article_number": "",
+    "productB_pzn": "03086976",
+    "productB_product_number": "300800",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 23G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4666410B_66",
+    "productA_article_number": "4666410B",
+    "productA_pzn": "18746444",
+    "productA_product_number": "",
+    "productB_id": "_20",
+    "productB_article_number": "",
+    "productB_pzn": "18469068",
+    "productB_product_number": "303273",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 23G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4650034B_76",
+    "productA_article_number": "4650034B",
+    "productA_pzn": "18746674",
+    "productA_product_number": "",
+    "productB_id": "_27",
+    "productB_article_number": "",
+    "productB_pzn": "18469074",
+    "productB_product_number": "303262",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4650034B_76",
+    "productA_article_number": "4650034B",
+    "productA_pzn": "18746674",
+    "productA_product_number": "",
+    "productB_id": "_32",
+    "productB_article_number": "",
+    "productB_pzn": "07664128",
+    "productB_product_number": "300779",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Nokor™ Admix Kanülen mit Skalpellspitze",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4650034B_76",
+    "productA_article_number": "4650034B",
+    "productA_pzn": "18746674",
+    "productA_product_number": "",
+    "productB_id": "_62",
+    "productB_article_number": "",
+    "productB_pzn": "14352642",
+    "productB_product_number": "309745",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spitzen mit BD Luer-Lok™-Ansatz und aufgesetzter Kanüle",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4665120B_77",
+    "productA_article_number": "4665120B",
+    "productA_pzn": "18746680",
+    "productA_product_number": "",
+    "productB_id": "_27",
+    "productB_article_number": "",
+    "productB_pzn": "18469074",
+    "productB_product_number": "303262",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4665120B_77",
+    "productA_article_number": "4665120B",
+    "productA_pzn": "18746680",
+    "productA_product_number": "",
+    "productB_id": "_32",
+    "productB_article_number": "",
+    "productB_pzn": "07664128",
+    "productB_product_number": "300779",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Nokor™ Admix Kanülen mit Skalpellspitze",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4665120B_77",
+    "productA_article_number": "4665120B",
+    "productA_pzn": "18746680",
+    "productA_product_number": "",
+    "productB_id": "_62",
+    "productB_article_number": "",
+    "productB_pzn": "14352642",
+    "productB_product_number": "309745",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spitzen mit BD Luer-Lok™-Ansatz und aufgesetzter Kanüle",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4667123B_78",
+    "productA_article_number": "4667123B",
+    "productA_pzn": "18746697",
+    "productA_product_number": "",
+    "productB_id": "_26",
+    "productB_article_number": "",
+    "productB_pzn": "18469105",
+    "productB_product_number": "310205",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~50.0mm / 50.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670002S-01_83",
+    "productA_article_number": "4670002S-01",
+    "productA_pzn": "13353705",
+    "productA_product_number": "",
+    "productB_id": "_0",
+    "productB_article_number": "",
+    "productB_pzn": "05012172",
+    "productB_product_number": "305771",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 30G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670005S-01_84",
+    "productA_article_number": "4670005S-01",
+    "productA_pzn": "13353734",
+    "productA_product_number": "",
+    "productB_id": "_1",
+    "productB_article_number": "",
+    "productB_pzn": "05012031",
+    "productB_product_number": "305770",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 27G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670005S-01_84",
+    "productA_article_number": "4670005S-01",
+    "productA_pzn": "13353734",
+    "productA_product_number": "",
+    "productB_id": "_38",
+    "productB_article_number": "",
+    "productB_pzn": "02514909",
+    "productB_product_number": "305945",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionssystem",
+    "confidence": 1.0,
+    "explanation": "Gauge 27G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670012S-01_86",
+    "productA_article_number": "4670012S-01",
+    "productA_pzn": "13353757",
+    "productA_product_number": "",
+    "productB_id": "_2",
+    "productB_article_number": "",
+    "productB_pzn": "04219646",
+    "productB_product_number": "305760",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670012S-01_86",
+    "productA_article_number": "4670012S-01",
+    "productA_pzn": "13353757",
+    "productA_product_number": "",
+    "productB_id": "_9",
+    "productB_article_number": "",
+    "productB_pzn": "08848161",
+    "productB_product_number": "305901",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670016S-01_87",
+    "productA_article_number": "4670016S-01",
+    "productA_pzn": "13353763",
+    "productA_product_number": "",
+    "productB_id": "_3",
+    "productB_article_number": "",
+    "productB_pzn": "09235213",
+    "productB_product_number": "305891",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 25G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670016S-01_87",
+    "productA_article_number": "4670016S-01",
+    "productA_pzn": "13353763",
+    "productA_product_number": "",
+    "productB_id": "_10",
+    "productB_article_number": "",
+    "productB_pzn": "08848178",
+    "productB_product_number": "305916",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 25G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670025S-01_90",
+    "productA_article_number": "4670025S-01",
+    "productA_pzn": "13353800",
+    "productA_product_number": "",
+    "productB_id": "_4",
+    "productB_article_number": "",
+    "productB_pzn": "04219617",
+    "productB_product_number": "305892",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 23G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670025S-01_90",
+    "productA_article_number": "4670025S-01",
+    "productA_pzn": "13353800",
+    "productA_product_number": "",
+    "productB_id": "_11",
+    "productB_article_number": "",
+    "productB_pzn": "08848155",
+    "productB_product_number": "305902",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 23G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670028S-01_92",
+    "productA_article_number": "4670028S-01",
+    "productA_pzn": "13353823",
+    "productA_product_number": "",
+    "productB_id": "_12",
+    "productB_article_number": "",
+    "productB_pzn": "18601645",
+    "productB_product_number": "304387",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 23G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670040S-01_96",
+    "productA_article_number": "4670040S-01",
+    "productA_pzn": "13353881",
+    "productA_product_number": "",
+    "productB_id": "_5",
+    "productB_article_number": "",
+    "productB_pzn": "05012054",
+    "productB_product_number": "305894",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 21G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670040S-01_96",
+    "productA_article_number": "4670040S-01",
+    "productA_pzn": "13353881",
+    "productA_product_number": "",
+    "productB_id": "_13",
+    "productB_article_number": "",
+    "productB_pzn": "08848126",
+    "productB_product_number": "305915",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 21G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670045S-01_98",
+    "productA_article_number": "4670045S-01",
+    "productA_pzn": "13353906",
+    "productA_product_number": "",
+    "productB_id": "_6",
+    "productB_article_number": "",
+    "productB_pzn": "04219652",
+    "productB_product_number": "305895",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 21G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670045S-01_98",
+    "productA_article_number": "4670045S-01",
+    "productA_pzn": "13353906",
+    "productA_product_number": "",
+    "productB_id": "_14",
+    "productB_article_number": "",
+    "productB_pzn": "08848149",
+    "productB_product_number": "305917",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 21G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670053S-01_102",
+    "productA_article_number": "4670053S-01",
+    "productA_pzn": "13353680",
+    "productA_product_number": "",
+    "productB_id": "_30",
+    "productB_article_number": "",
+    "productB_pzn": "10044375",
+    "productB_product_number": "305181",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD® Blunt Fill und BD® Blunt Filter Sicherheitsaufziehkanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670055S-01_103",
+    "productA_article_number": "4670055S-01",
+    "productA_pzn": "13353698",
+    "productA_product_number": "",
+    "productB_id": "_7",
+    "productB_article_number": "",
+    "productB_pzn": "09235325",
+    "productB_product_number": "302437",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670055S-01_103",
+    "productA_article_number": "4670055S-01",
+    "productA_pzn": "13353698",
+    "productA_product_number": "",
+    "productB_id": "_15",
+    "productB_article_number": "",
+    "productB_pzn": "08848190",
+    "productB_product_number": "305918",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4670055S-01_103",
+    "productA_article_number": "4670055S-01",
+    "productA_pzn": "13353698",
+    "productA_product_number": "",
+    "productB_id": "_29",
+    "productB_article_number": "",
+    "productB_pzn": "11135594",
+    "productB_product_number": "303129",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD® Blunt Fill und BD® Blunt Filter Sicherheitsaufziehkanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4038088B_104",
+    "productA_article_number": "4038088B",
+    "productA_pzn": "18746734",
+    "productA_product_number": "",
+    "productB_id": "_27",
+    "productB_article_number": "",
+    "productB_pzn": "18469074",
+    "productB_product_number": "303262",
+    "productA_line": "Sterican® MIX",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4038088B_104",
+    "productA_article_number": "4038088B",
+    "productA_pzn": "18746734",
+    "productA_product_number": "",
+    "productB_id": "_32",
+    "productB_article_number": "",
+    "productB_pzn": "07664128",
+    "productB_product_number": "300779",
+    "productA_line": "Sterican® MIX",
+    "productB_line": "BD Nokor™ Admix Kanülen mit Skalpellspitze",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "4038088B_104",
+    "productA_article_number": "4038088B",
+    "productA_pzn": "18746734",
+    "productA_product_number": "",
+    "productB_id": "_62",
+    "productB_article_number": "",
+    "productB_pzn": "14352642",
+    "productB_product_number": "309745",
+    "productA_line": "Sterican® MIX",
+    "productB_line": "BD Plastipak™ Spitzen mit BD Luer-Lok™-Ansatz und aufgesetzter Kanüle",
+    "confidence": 1.0,
+    "explanation": "Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.65
+    }
+  },
+  {
+    "productA_id": "9161376V_36",
+    "productA_article_number": "9161376V",
+    "productA_pzn": "01349035",
+    "productA_product_number": "",
+    "productB_id": "_44",
+    "productB_article_number": "",
+    "productB_pzn": "07664163",
+    "productB_product_number": "305501",
+    "productA_line": "Omnifix® 100 für U-100 Insulin, mit Luer-Ansatz, gefertigt nach der DIN EN ISO-Norm 8537 U-100",
+    "productB_line": "BD Plastipak™ Spritzen mit eingeschweißter Kanüle, minimierter Totraum, steril verpackt im Beutel zu 10 Stück*",
+    "confidence": 0.984,
+    "explanation": "Gauge 26G match; Length ~12.0mm / 12.7mm; Volume 1.0ml / 1.0ml; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.93,
+        "size": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.8500000000000001,
+      "raw_score": 0.8360000000000002
+    }
+  },
+  {
+    "productA_id": "9151125S_38",
+    "productA_article_number": "9151125S",
+    "productA_pzn": "00465650",
+    "productA_product_number": "",
+    "productB_id": "_43",
+    "productB_article_number": "",
+    "productB_pzn": "11652906",
+    "productB_product_number": "303177",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.978,
+    "explanation": "Gauge 30G match; Length ~12.0mm / 12.7mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.93,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6360000000000001
+    }
+  },
+  {
+    "productA_id": "9151141S_40",
+    "productA_article_number": "9151141S",
+    "productA_pzn": "00465673",
+    "productA_product_number": "",
+    "productB_id": "_43",
+    "productB_article_number": "",
+    "productB_pzn": "11652906",
+    "productB_product_number": "303177",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.978,
+    "explanation": "Gauge 30G match; Length ~12.0mm / 12.7mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.93,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6360000000000001
+    }
+  },
+  {
+    "productA_id": "4656300B_47",
+    "productA_article_number": "4656300B",
+    "productA_pzn": "18746295",
+    "productA_product_number": "",
+    "productB_id": "_43",
+    "productB_article_number": "",
+    "productB_pzn": "11652906",
+    "productB_product_number": "303177",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.978,
+    "explanation": "Gauge 30G match; Length ~12.0mm / 12.7mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.93,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6360000000000001
+    }
+  },
+  {
+    "productA_id": "4665457B_52",
+    "productA_article_number": "4665457B",
+    "productA_pzn": "18746361",
+    "productA_product_number": "",
+    "productB_id": "_44",
+    "productB_article_number": "",
+    "productB_pzn": "07664163",
+    "productB_product_number": "305501",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit eingeschweißter Kanüle, minimierter Totraum, steril verpackt im Beutel zu 10 Stück*",
+    "confidence": 0.978,
+    "explanation": "Gauge 26G match; Length ~12.0mm / 12.7mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.93,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6360000000000001
+    }
+  },
+  {
+    "productA_id": "9151125S_38",
+    "productA_article_number": "9151125S",
+    "productA_pzn": "00465650",
+    "productA_product_number": "",
+    "productB_id": "_16",
+    "productB_article_number": "",
+    "productB_pzn": "03087148",
+    "productB_product_number": "304000",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.969,
+    "explanation": "Gauge 30G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6300000000000001
+    }
+  },
+  {
+    "productA_id": "9151141S_40",
+    "productA_article_number": "9151141S",
+    "productA_pzn": "00465673",
+    "productA_product_number": "",
+    "productB_id": "_16",
+    "productB_article_number": "",
+    "productB_pzn": "03087148",
+    "productB_product_number": "304000",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.969,
+    "explanation": "Gauge 30G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6300000000000001
+    }
+  },
+  {
+    "productA_id": "4656300B_47",
+    "productA_article_number": "4656300B",
+    "productA_pzn": "18746295",
+    "productA_product_number": "",
+    "productB_id": "_16",
+    "productB_article_number": "",
+    "productB_pzn": "03087148",
+    "productB_product_number": "304000",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.969,
+    "explanation": "Gauge 30G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6300000000000001
+    }
+  },
+  {
+    "productA_id": "4665406B_48",
+    "productA_article_number": "4665406B",
+    "productA_pzn": "18746326",
+    "productA_product_number": "",
+    "productB_id": "_17",
+    "productB_article_number": "",
+    "productB_pzn": "01319169",
+    "productB_product_number": "300635",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.969,
+    "explanation": "Gauge 27G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6300000000000001
+    }
+  },
+  {
+    "productA_id": "4657853B_54",
+    "productA_article_number": "4657853B",
+    "productA_pzn": "18746384",
+    "productA_product_number": "",
+    "productB_id": "_2",
+    "productB_article_number": "",
+    "productB_pzn": "04219646",
+    "productB_product_number": "305760",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4657543B_55",
+    "productA_article_number": "4657543B",
+    "productA_pzn": "18746510",
+    "productA_product_number": "",
+    "productB_id": "_5",
+    "productB_article_number": "",
+    "productB_pzn": "05012054",
+    "productB_product_number": "305894",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 21G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4657543B_55",
+    "productA_article_number": "4657543B",
+    "productA_pzn": "18746510",
+    "productA_product_number": "",
+    "productB_id": "_13",
+    "productB_article_number": "",
+    "productB_pzn": "08848126",
+    "productB_product_number": "305915",
+    "productA_line": "Sterican®",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 21G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "9186158B_56",
+    "productA_article_number": "9186158B",
+    "productA_pzn": "18746390",
+    "productA_product_number": "",
+    "productB_id": "_3",
+    "productB_article_number": "",
+    "productB_pzn": "09235213",
+    "productB_product_number": "305891",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 25G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "9186158B_56",
+    "productA_article_number": "9186158B",
+    "productA_pzn": "18746390",
+    "productA_product_number": "",
+    "productB_id": "_10",
+    "productB_article_number": "",
+    "productB_pzn": "08848178",
+    "productB_product_number": "305916",
+    "productA_line": "Sterican®",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 25G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4657527B_57",
+    "productA_article_number": "4657527B",
+    "productA_pzn": "18746527",
+    "productA_product_number": "",
+    "productB_id": "_6",
+    "productB_article_number": "",
+    "productB_pzn": "04219652",
+    "productB_product_number": "305895",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 21G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4657527B_57",
+    "productA_article_number": "4657527B",
+    "productA_pzn": "18746527",
+    "productA_product_number": "",
+    "productB_id": "_14",
+    "productB_article_number": "",
+    "productB_pzn": "08848149",
+    "productB_product_number": "305917",
+    "productA_line": "Sterican®",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 21G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4657667B_62",
+    "productA_article_number": "4657667B",
+    "productA_pzn": "18746421",
+    "productA_product_number": "",
+    "productB_id": "_4",
+    "productB_article_number": "",
+    "productB_pzn": "04219617",
+    "productB_product_number": "305892",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 23G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4657667B_62",
+    "productA_article_number": "4657667B",
+    "productA_pzn": "18746421",
+    "productA_product_number": "",
+    "productB_id": "_11",
+    "productB_article_number": "",
+    "productB_pzn": "08848155",
+    "productB_product_number": "305902",
+    "productA_line": "Sterican®",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 23G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4666410B_66",
+    "productA_article_number": "4666410B",
+    "productA_pzn": "18746444",
+    "productA_product_number": "",
+    "productB_id": "_12",
+    "productB_article_number": "",
+    "productB_pzn": "18601645",
+    "productB_product_number": "304387",
+    "productA_line": "Sterican®",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.946,
+    "explanation": "Gauge 23G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670002S-01_83",
+    "productA_article_number": "4670002S-01",
+    "productA_pzn": "13353705",
+    "productA_product_number": "",
+    "productB_id": "_16",
+    "productB_article_number": "",
+    "productB_pzn": "03087148",
+    "productB_product_number": "304000",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.946,
+    "explanation": "Gauge 30G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670005S-01_84",
+    "productA_article_number": "4670005S-01",
+    "productA_pzn": "13353734",
+    "productA_product_number": "",
+    "productB_id": "_17",
+    "productB_article_number": "",
+    "productB_pzn": "01319169",
+    "productB_product_number": "300635",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.946,
+    "explanation": "Gauge 27G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670012S-01_86",
+    "productA_article_number": "4670012S-01",
+    "productA_pzn": "13353757",
+    "productA_product_number": "",
+    "productB_id": "_19",
+    "productB_article_number": "",
+    "productB_pzn": "03087125",
+    "productB_product_number": "300600",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.946,
+    "explanation": "Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670016S-01_87",
+    "productA_article_number": "4670016S-01",
+    "productA_pzn": "13353763",
+    "productA_product_number": "",
+    "productB_id": "_18",
+    "productB_article_number": "",
+    "productB_pzn": "03086982",
+    "productB_product_number": "300400",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.946,
+    "explanation": "Gauge 25G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670025S-01_90",
+    "productA_article_number": "4670025S-01",
+    "productA_pzn": "13353800",
+    "productA_product_number": "",
+    "productB_id": "_21",
+    "productB_article_number": "",
+    "productB_pzn": "03086976",
+    "productB_product_number": "300800",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.946,
+    "explanation": "Gauge 23G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670028S-01_92",
+    "productA_article_number": "4670028S-01",
+    "productA_pzn": "13353823",
+    "productA_product_number": "",
+    "productB_id": "_20",
+    "productB_article_number": "",
+    "productB_pzn": "18469068",
+    "productB_product_number": "303273",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.946,
+    "explanation": "Gauge 23G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670040S-01_96",
+    "productA_article_number": "4670040S-01",
+    "productA_pzn": "13353881",
+    "productA_product_number": "",
+    "productB_id": "_24",
+    "productB_article_number": "",
+    "productB_pzn": "07664080",
+    "productB_product_number": "301156",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.946,
+    "explanation": "Gauge 21G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670045S-01_98",
+    "productA_article_number": "4670045S-01",
+    "productA_pzn": "13353906",
+    "productA_product_number": "",
+    "productB_id": "_23",
+    "productB_article_number": "",
+    "productB_pzn": "03086930",
+    "productB_product_number": "304432",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.946,
+    "explanation": "Gauge 21G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670053S-01_102",
+    "productA_article_number": "4670053S-01",
+    "productA_pzn": "13353680",
+    "productA_product_number": "",
+    "productB_id": "_61",
+    "productB_article_number": "",
+    "productB_pzn": "14352613",
+    "productB_product_number": "309744",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Plastipak™ Spitzen mit BD Luer-Lok™-Ansatz und aufgesetzter Kanüle",
+    "confidence": 0.946,
+    "explanation": "Gauge 18G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4670053S-01_102",
+    "productA_article_number": "4670053S-01",
+    "productA_pzn": "13353680",
+    "productA_product_number": "",
+    "productB_id": "_63",
+    "productB_article_number": "",
+    "productB_pzn": "14352665",
+    "productB_product_number": "309746",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Plastipak™ Spitzen mit BD Luer-Lok™-Ansatz und aufgesetzter Kanüle – lichtgeschützt",
+    "confidence": 0.946,
+    "explanation": "Gauge 18G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.615
+    }
+  },
+  {
+    "productA_id": "4665406B_48",
+    "productA_article_number": "4665406B",
+    "productA_pzn": "18746326",
+    "productA_product_number": "",
+    "productB_id": "_42",
+    "productB_article_number": "",
+    "productB_pzn": "18601639",
+    "productB_product_number": "303299",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.938,
+    "explanation": "Gauge 27G match; Length ~12.0mm / 10.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.8,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6100000000000001
+    }
+  },
+  {
+    "productA_id": "4665406B_48",
+    "productA_article_number": "4665406B",
+    "productA_pzn": "18746326",
+    "productA_product_number": "",
+    "productB_id": "_45",
+    "productB_article_number": "",
+    "productB_pzn": "07664186",
+    "productB_product_number": "305502",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit eingeschweißter Kanüle, minimierter Totraum, steril verpackt im Beutel zu 10 Stück*",
+    "confidence": 0.938,
+    "explanation": "Gauge 27G match; Length ~12.0mm / 10.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.8,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.6100000000000001
+    }
+  },
+  {
+    "productA_id": "4670002S-01_83",
+    "productA_article_number": "4670002S-01",
+    "productA_pzn": "13353705",
+    "productA_product_number": "",
+    "productB_id": "_43",
+    "productB_article_number": "",
+    "productB_pzn": "11652906",
+    "productB_product_number": "303177",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.937,
+    "explanation": "Gauge 30G match; Length ~13.0mm / 12.7mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.97,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.609
+    }
+  },
+  {
+    "productA_id": "4670008S-01_85",
+    "productA_article_number": "4670008S-01",
+    "productA_pzn": "13353740",
+    "productA_product_number": "",
+    "productB_id": "_44",
+    "productB_article_number": "",
+    "productB_pzn": "07664163",
+    "productB_product_number": "305501",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Plastipak™ Spritzen mit eingeschweißter Kanüle, minimierter Totraum, steril verpackt im Beutel zu 10 Stück*",
+    "confidence": 0.937,
+    "explanation": "Gauge 26G match; Length ~13.0mm / 12.7mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.97,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.609
+    }
+  },
+  {
+    "productA_id": "9151125S_38",
+    "productA_article_number": "9151125S",
+    "productA_pzn": "00465650",
+    "productA_product_number": "",
+    "productB_id": "_0",
+    "productB_article_number": "",
+    "productB_pzn": "05012172",
+    "productB_product_number": "305771",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.915,
+    "explanation": "Gauge 30G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.5950000000000001
+    }
+  },
+  {
+    "productA_id": "9151141S_40",
+    "productA_article_number": "9151141S",
+    "productA_pzn": "00465673",
+    "productA_product_number": "",
+    "productB_id": "_0",
+    "productB_article_number": "",
+    "productB_pzn": "05012172",
+    "productB_product_number": "305771",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.915,
+    "explanation": "Gauge 30G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.5950000000000001
+    }
+  },
+  {
+    "productA_id": "4656300B_47",
+    "productA_article_number": "4656300B",
+    "productA_pzn": "18746295",
+    "productA_product_number": "",
+    "productB_id": "_0",
+    "productB_article_number": "",
+    "productB_pzn": "05012172",
+    "productB_product_number": "305771",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.915,
+    "explanation": "Gauge 30G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.5950000000000001
+    }
+  },
+  {
+    "productA_id": "9180109B_107",
+    "productA_article_number": "9180109B",
+    "productA_pzn": "18746728",
+    "productA_product_number": "",
+    "productB_id": "_24",
+    "productB_article_number": "",
+    "productB_pzn": "07664080",
+    "productB_product_number": "301156",
+    "productA_line": "Sterican® Stumpf",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.908,
+    "explanation": "Gauge 21G match; Length ~22.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.7,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.5900000000000001
+    }
+  },
+  {
+    "productA_id": "9151117S_37",
+    "productA_article_number": "9151117S",
+    "productA_pzn": "00465420",
+    "productA_product_number": "",
+    "productB_id": "_43",
+    "productB_article_number": "",
+    "productB_pzn": "11652906",
+    "productB_product_number": "303177",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.855,
+    "explanation": "Gauge 30G match; Length ~8.0mm / 12.7mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.53,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.556
+    }
+  },
+  {
+    "productA_id": "9151133S_39",
+    "productA_article_number": "9151133S",
+    "productA_pzn": "00465667",
+    "productA_product_number": "",
+    "productB_id": "_43",
+    "productB_article_number": "",
+    "productB_pzn": "11652906",
+    "productB_product_number": "303177",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.855,
+    "explanation": "Gauge 30G match; Length ~8.0mm / 12.7mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.53,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.556
+    }
+  },
+  {
+    "productA_id": "9180109B_107",
+    "productA_article_number": "9180109B",
+    "productA_pzn": "18746728",
+    "productA_product_number": "",
+    "productB_id": "_5",
+    "productB_article_number": "",
+    "productB_pzn": "05012054",
+    "productB_product_number": "305894",
+    "productA_line": "Sterican® Stumpf",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.854,
+    "explanation": "Gauge 21G match; Length ~22.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.7,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.555
+    }
+  },
+  {
+    "productA_id": "9180109B_107",
+    "productA_article_number": "9180109B",
+    "productA_pzn": "18746728",
+    "productA_product_number": "",
+    "productB_id": "_13",
+    "productB_article_number": "",
+    "productB_pzn": "08848126",
+    "productB_product_number": "305915",
+    "productA_line": "Sterican® Stumpf",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.854,
+    "explanation": "Gauge 21G match; Length ~22.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.7,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.555
+    }
+  },
+  {
+    "productA_id": "9151117S_37",
+    "productA_article_number": "9151117S",
+    "productA_pzn": "00465420",
+    "productA_product_number": "",
+    "productB_id": "_16",
+    "productB_article_number": "",
+    "productB_pzn": "03087148",
+    "productB_product_number": "304000",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.846,
+    "explanation": "Gauge 30G match; Length ~8.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.55
+    }
+  },
+  {
+    "productA_id": "9151133S_39",
+    "productA_article_number": "9151133S",
+    "productA_pzn": "00465667",
+    "productA_product_number": "",
+    "productB_id": "_16",
+    "productB_article_number": "",
+    "productB_pzn": "03087148",
+    "productB_product_number": "304000",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.846,
+    "explanation": "Gauge 30G match; Length ~8.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.55
+    }
+  },
+  {
+    "productA_id": "4657640B_64",
+    "productA_article_number": "4657640B",
+    "productA_pzn": "18746438",
+    "productA_product_number": "",
+    "productB_id": "_21",
+    "productB_article_number": "",
+    "productB_pzn": "03086976",
+    "productB_product_number": "300800",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.846,
+    "explanation": "Gauge 23G match; Length ~30.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.55
+    }
+  },
+  {
+    "productA_id": "4670027S-01_91",
+    "productA_article_number": "4670027S-01",
+    "productA_pzn": "13353817",
+    "productA_product_number": "",
+    "productB_id": "_4",
+    "productB_article_number": "",
+    "productB_pzn": "04219617",
+    "productB_product_number": "305892",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.846,
+    "explanation": "Gauge 23G match; Length ~30.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.55
+    }
+  },
+  {
+    "productA_id": "4670027S-01_91",
+    "productA_article_number": "4670027S-01",
+    "productA_pzn": "13353817",
+    "productA_product_number": "",
+    "productB_id": "_11",
+    "productB_article_number": "",
+    "productB_pzn": "08848155",
+    "productB_product_number": "305902",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.846,
+    "explanation": "Gauge 23G match; Length ~30.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.55
+    }
+  },
+  {
+    "productA_id": "4670042S-01_97",
+    "productA_article_number": "4670042S-01",
+    "productA_pzn": "13353898",
+    "productA_product_number": "",
+    "productB_id": "_5",
+    "productB_article_number": "",
+    "productB_pzn": "05012054",
+    "productB_product_number": "305894",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.846,
+    "explanation": "Gauge 21G match; Length ~30.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.55
+    }
+  },
+  {
+    "productA_id": "4670042S-01_97",
+    "productA_article_number": "4670042S-01",
+    "productA_pzn": "13353898",
+    "productA_product_number": "",
+    "productB_id": "_13",
+    "productB_article_number": "",
+    "productB_pzn": "08848126",
+    "productB_product_number": "305915",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.846,
+    "explanation": "Gauge 21G match; Length ~30.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.55
+    }
+  },
+  {
+    "productA_id": "4657705B_49",
+    "productA_article_number": "4657705B",
+    "productA_pzn": "18746332",
+    "productA_product_number": "",
+    "productB_id": "_8",
+    "productB_article_number": "",
+    "productB_pzn": "08848184",
+    "productB_product_number": "305921",
+    "productA_line": "Sterican®",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.823,
+    "explanation": "Gauge 27G match; Length ~20.0mm / 16.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.6,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.535
+    }
+  },
+  {
+    "productA_id": "4657683B_53",
+    "productA_article_number": "4657683B",
+    "productA_pzn": "18746378",
+    "productA_product_number": "",
+    "productB_id": "_18",
+    "productB_article_number": "",
+    "productB_pzn": "03086982",
+    "productB_product_number": "300400",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.808,
+    "explanation": "Gauge 26G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.525
+    }
+  },
+  {
+    "productA_id": "4657675B_60",
+    "productA_article_number": "4657675B",
+    "productA_pzn": "18746415",
+    "productA_product_number": "",
+    "productB_id": "_21",
+    "productB_article_number": "",
+    "productB_pzn": "03086976",
+    "productB_product_number": "300800",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.808,
+    "explanation": "Gauge 24G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.525
+    }
+  },
+  {
+    "productA_id": "4670008S-01_85",
+    "productA_article_number": "4670008S-01",
+    "productA_pzn": "13353740",
+    "productA_product_number": "",
+    "productB_id": "_1",
+    "productB_article_number": "",
+    "productB_pzn": "05012031",
+    "productB_product_number": "305770",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.808,
+    "explanation": "Gauge 26G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.525
+    }
+  },
+  {
+    "productA_id": "4670008S-01_85",
+    "productA_article_number": "4670008S-01",
+    "productA_pzn": "13353740",
+    "productA_product_number": "",
+    "productB_id": "_38",
+    "productB_article_number": "",
+    "productB_pzn": "02514909",
+    "productB_product_number": "305945",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionssystem",
+    "confidence": 0.808,
+    "explanation": "Gauge 26G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.525
+    }
+  },
+  {
+    "productA_id": "4670022S-01_89",
+    "productA_article_number": "4670022S-01",
+    "productA_pzn": "13353792",
+    "productA_product_number": "",
+    "productB_id": "_4",
+    "productB_article_number": "",
+    "productB_pzn": "04219617",
+    "productB_product_number": "305892",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.808,
+    "explanation": "Gauge 24G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.525
+    }
+  },
+  {
+    "productA_id": "4670022S-01_89",
+    "productA_article_number": "4670022S-01",
+    "productA_pzn": "13353792",
+    "productA_product_number": "",
+    "productB_id": "_11",
+    "productB_article_number": "",
+    "productB_pzn": "08848155",
+    "productB_product_number": "305902",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.808,
+    "explanation": "Gauge 24G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.525
+    }
+  },
+  {
+    "productA_id": "9151117S_37",
+    "productA_article_number": "9151117S",
+    "productA_pzn": "00465420",
+    "productA_product_number": "",
+    "productB_id": "_0",
+    "productB_article_number": "",
+    "productB_pzn": "05012172",
+    "productB_product_number": "305771",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.792,
+    "explanation": "Gauge 30G match; Length ~8.0mm / 13.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.515
+    }
+  },
+  {
+    "productA_id": "9151133S_39",
+    "productA_article_number": "9151133S",
+    "productA_pzn": "00465667",
+    "productA_product_number": "",
+    "productB_id": "_0",
+    "productB_article_number": "",
+    "productB_pzn": "05012172",
+    "productB_product_number": "305771",
+    "productA_line": "oder 2,0 I.E. Insulin (Omnican® 100) (2) Polystyrol",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.792,
+    "explanation": "Gauge 30G match; Length ~8.0mm / 13.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.515
+    }
+  },
+  {
+    "productA_id": "4657640B_64",
+    "productA_article_number": "4657640B",
+    "productA_pzn": "18746438",
+    "productA_product_number": "",
+    "productB_id": "_4",
+    "productB_article_number": "",
+    "productB_pzn": "04219617",
+    "productB_product_number": "305892",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.792,
+    "explanation": "Gauge 23G match; Length ~30.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.515
+    }
+  },
+  {
+    "productA_id": "4657640B_64",
+    "productA_article_number": "4657640B",
+    "productA_pzn": "18746438",
+    "productA_product_number": "",
+    "productB_id": "_11",
+    "productB_article_number": "",
+    "productB_pzn": "08848155",
+    "productB_product_number": "305902",
+    "productA_line": "Sterican®",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.792,
+    "explanation": "Gauge 23G match; Length ~30.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.515
+    }
+  },
+  {
+    "productA_id": "4670027S-01_91",
+    "productA_article_number": "4670027S-01",
+    "productA_pzn": "13353817",
+    "productA_product_number": "",
+    "productB_id": "_21",
+    "productB_article_number": "",
+    "productB_pzn": "03086976",
+    "productB_product_number": "300800",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.792,
+    "explanation": "Gauge 23G match; Length ~30.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.515
+    }
+  },
+  {
+    "productA_id": "4670042S-01_97",
+    "productA_article_number": "4670042S-01",
+    "productA_pzn": "13353898",
+    "productA_product_number": "",
+    "productB_id": "_24",
+    "productB_article_number": "",
+    "productB_pzn": "07664080",
+    "productB_product_number": "301156",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.792,
+    "explanation": "Gauge 21G match; Length ~30.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.515
+    }
+  },
+  {
+    "productA_id": "929G12S-41_46",
+    "productA_article_number": "929G12S-41",
+    "productA_pzn": "07328488",
+    "productA_product_number": "",
+    "productB_id": "_43",
+    "productB_article_number": "",
+    "productB_pzn": "11652906",
+    "productB_product_number": "303177",
+    "productA_line": "Omnican® fine",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.786,
+    "explanation": "Gauge 29G match; Length ~12.0mm / 12.7mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.93,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.5110000000000001
+    }
+  },
+  {
+    "productA_id": "9161376V_36",
+    "productA_article_number": "9161376V",
+    "productA_pzn": "01349035",
+    "productA_product_number": "",
+    "productB_id": "_17",
+    "productB_article_number": "",
+    "productB_pzn": "01319169",
+    "productB_product_number": "300635",
+    "productA_line": "Omnifix® 100 für U-100 Insulin, mit Luer-Ansatz, gefertigt nach der DIN EN ISO-Norm 8537 U-100",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.777,
+    "explanation": "Gauge 26G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.5050000000000001
+    }
+  },
+  {
+    "productA_id": "929G12S-41_46",
+    "productA_article_number": "929G12S-41",
+    "productA_pzn": "07328488",
+    "productA_product_number": "",
+    "productB_id": "_16",
+    "productB_article_number": "",
+    "productB_pzn": "03087148",
+    "productB_product_number": "304000",
+    "productA_line": "Omnican® fine",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.777,
+    "explanation": "Gauge 29G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.5050000000000001
+    }
+  },
+  {
+    "productA_id": "4665457B_52",
+    "productA_article_number": "4665457B",
+    "productA_pzn": "18746361",
+    "productA_product_number": "",
+    "productB_id": "_17",
+    "productB_article_number": "",
+    "productB_pzn": "01319169",
+    "productB_product_number": "300635",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.777,
+    "explanation": "Gauge 26G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.5050000000000001
+    }
+  },
+  {
+    "productA_id": "4657683B_53",
+    "productA_article_number": "4657683B",
+    "productA_pzn": "18746378",
+    "productA_product_number": "",
+    "productB_id": "_3",
+    "productB_article_number": "",
+    "productB_pzn": "09235213",
+    "productB_product_number": "305891",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.754,
+    "explanation": "Gauge 26G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.49
+    }
+  },
+  {
+    "productA_id": "4657683B_53",
+    "productA_article_number": "4657683B",
+    "productA_pzn": "18746378",
+    "productA_product_number": "",
+    "productB_id": "_10",
+    "productB_article_number": "",
+    "productB_pzn": "08848178",
+    "productB_product_number": "305916",
+    "productA_line": "Sterican®",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.754,
+    "explanation": "Gauge 26G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.49
+    }
+  },
+  {
+    "productA_id": "4657675B_60",
+    "productA_article_number": "4657675B",
+    "productA_pzn": "18746415",
+    "productA_product_number": "",
+    "productB_id": "_4",
+    "productB_article_number": "",
+    "productB_pzn": "04219617",
+    "productB_product_number": "305892",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.754,
+    "explanation": "Gauge 24G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.49
+    }
+  },
+  {
+    "productA_id": "4657675B_60",
+    "productA_article_number": "4657675B",
+    "productA_pzn": "18746415",
+    "productA_product_number": "",
+    "productB_id": "_11",
+    "productB_article_number": "",
+    "productB_pzn": "08848155",
+    "productB_product_number": "305902",
+    "productA_line": "Sterican®",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.754,
+    "explanation": "Gauge 24G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.49
+    }
+  },
+  {
+    "productA_id": "4670022S-01_89",
+    "productA_article_number": "4670022S-01",
+    "productA_pzn": "13353792",
+    "productA_product_number": "",
+    "productB_id": "_21",
+    "productB_article_number": "",
+    "productB_pzn": "03086976",
+    "productB_product_number": "300800",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.754,
+    "explanation": "Gauge 24G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.49
+    }
+  },
+  {
+    "productA_id": "9161376V_36",
+    "productA_article_number": "9161376V",
+    "productA_pzn": "01349035",
+    "productA_product_number": "",
+    "productB_id": "_42",
+    "productB_article_number": "",
+    "productB_pzn": "18601639",
+    "productB_product_number": "303299",
+    "productA_line": "Omnifix® 100 für U-100 Insulin, mit Luer-Ansatz, gefertigt nach der DIN EN ISO-Norm 8537 U-100",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.746,
+    "explanation": "Gauge 26G match; Length ~12.0mm / 10.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.8,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.48500000000000004
+    }
+  },
+  {
+    "productA_id": "4665457B_52",
+    "productA_article_number": "4665457B",
+    "productA_pzn": "18746361",
+    "productA_product_number": "",
+    "productB_id": "_42",
+    "productB_article_number": "",
+    "productB_pzn": "18601639",
+    "productB_product_number": "303299",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.746,
+    "explanation": "Gauge 26G match; Length ~12.0mm / 10.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.8,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.48500000000000004
+    }
+  },
+  {
+    "productA_id": "929G12S-41_46",
+    "productA_article_number": "929G12S-41",
+    "productA_pzn": "07328488",
+    "productA_product_number": "",
+    "productB_id": "_0",
+    "productB_article_number": "",
+    "productB_pzn": "05012172",
+    "productB_product_number": "305771",
+    "productA_line": "Omnican® fine",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.723,
+    "explanation": "Gauge 29G match; Length ~12.0mm / 13.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.9,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.4700000000000001
+    }
+  },
+  {
+    "productA_id": "4657705B_49",
+    "productA_article_number": "4657705B",
+    "productA_pzn": "18746332",
+    "productA_product_number": "",
+    "productB_id": "_17",
+    "productB_article_number": "",
+    "productB_pzn": "01319169",
+    "productB_product_number": "300635",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4657705B_49",
+    "productA_article_number": "4657705B",
+    "productA_pzn": "18746332",
+    "productA_product_number": "",
+    "productB_id": "_42",
+    "productB_article_number": "",
+    "productB_pzn": "18601639",
+    "productB_product_number": "303299",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9186174B_50",
+    "productA_article_number": "9186174B",
+    "productA_pzn": "18746349",
+    "productA_product_number": "",
+    "productB_id": "_17",
+    "productB_article_number": "",
+    "productB_pzn": "01319169",
+    "productB_product_number": "300635",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9186174B_50",
+    "productA_article_number": "9186174B",
+    "productA_pzn": "18746349",
+    "productA_product_number": "",
+    "productB_id": "_42",
+    "productB_article_number": "",
+    "productB_pzn": "18601639",
+    "productB_product_number": "303299",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9186174B_50",
+    "productA_article_number": "9186174B",
+    "productA_pzn": "18746349",
+    "productA_product_number": "",
+    "productB_id": "_45",
+    "productB_article_number": "",
+    "productB_pzn": "07664186",
+    "productB_product_number": "305502",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit eingeschweißter Kanüle, minimierter Totraum, steril verpackt im Beutel zu 10 Stück*",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9186182B_51",
+    "productA_article_number": "9186182B",
+    "productA_pzn": "18746355",
+    "productA_product_number": "",
+    "productB_id": "_17",
+    "productB_article_number": "",
+    "productB_pzn": "01319169",
+    "productB_product_number": "300635",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9186182B_51",
+    "productA_article_number": "9186182B",
+    "productA_pzn": "18746355",
+    "productA_product_number": "",
+    "productB_id": "_42",
+    "productB_article_number": "",
+    "productB_pzn": "18601639",
+    "productB_product_number": "303299",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9186182B_51",
+    "productA_article_number": "9186182B",
+    "productA_pzn": "18746355",
+    "productA_product_number": "",
+    "productB_id": "_45",
+    "productB_article_number": "",
+    "productB_pzn": "07664186",
+    "productB_product_number": "305502",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit eingeschweißter Kanüle, minimierter Totraum, steril verpackt im Beutel zu 10 Stück*",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9186166B_58",
+    "productA_article_number": "9186166B",
+    "productA_pzn": "18746409",
+    "productA_product_number": "",
+    "productB_id": "_18",
+    "productB_article_number": "",
+    "productB_pzn": "03086982",
+    "productB_product_number": "300400",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 25G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9186166B_58",
+    "productA_article_number": "9186166B",
+    "productA_pzn": "18746409",
+    "productA_product_number": "",
+    "productB_id": "_19",
+    "productB_article_number": "",
+    "productB_pzn": "03087125",
+    "productB_product_number": "300600",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 25G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9186166B_58",
+    "productA_article_number": "9186166B",
+    "productA_pzn": "18746409",
+    "productA_product_number": "",
+    "productB_id": "_41",
+    "productB_article_number": "",
+    "productB_pzn": "11612752",
+    "productB_product_number": "303175",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.692,
+    "explanation": "Gauge 25G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665503B_59",
+    "productA_article_number": "4665503B",
+    "productA_pzn": "18746533",
+    "productA_product_number": "",
+    "productB_id": "_23",
+    "productB_article_number": "",
+    "productB_pzn": "03086930",
+    "productB_product_number": "304432",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 21G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665503B_59",
+    "productA_article_number": "4665503B",
+    "productA_pzn": "18746533",
+    "productA_product_number": "",
+    "productB_id": "_24",
+    "productB_article_number": "",
+    "productB_pzn": "07664080",
+    "productB_product_number": "301156",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 21G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4666410B_66",
+    "productA_article_number": "4666410B",
+    "productA_pzn": "18746444",
+    "productA_product_number": "",
+    "productB_id": "_21",
+    "productB_article_number": "",
+    "productB_pzn": "03086976",
+    "productB_product_number": "300800",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 23G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665600B_68",
+    "productA_article_number": "4665600B",
+    "productA_pzn": "18746450",
+    "productA_product_number": "",
+    "productB_id": "_20",
+    "productB_article_number": "",
+    "productB_pzn": "18469068",
+    "productB_product_number": "303273",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 23G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665600B_68",
+    "productA_article_number": "4665600B",
+    "productA_pzn": "18746450",
+    "productA_product_number": "",
+    "productB_id": "_21",
+    "productB_article_number": "",
+    "productB_pzn": "03086976",
+    "productB_product_number": "300800",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 23G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4667123B_78",
+    "productA_article_number": "4667123B",
+    "productA_pzn": "18746697",
+    "productA_product_number": "",
+    "productB_id": "_27",
+    "productB_article_number": "",
+    "productB_pzn": "18469074",
+    "productB_product_number": "303262",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 18G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4667123B_78",
+    "productA_article_number": "4667123B",
+    "productA_pzn": "18746697",
+    "productA_product_number": "",
+    "productB_id": "_32",
+    "productB_article_number": "",
+    "productB_pzn": "07664128",
+    "productB_product_number": "300779",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Nokor™ Admix Kanülen mit Skalpellspitze",
+    "confidence": 0.692,
+    "explanation": "Gauge 18G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665465_80",
+    "productA_article_number": "4665465",
+    "productA_pzn": "05466559",
+    "productA_product_number": "",
+    "productB_id": "_22",
+    "productB_article_number": "",
+    "productB_pzn": "03087088",
+    "productB_product_number": "301155",
+    "productA_line": "Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864 Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 21G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665465_80",
+    "productA_article_number": "4665465",
+    "productA_pzn": "05466559",
+    "productA_product_number": "",
+    "productB_id": "_23",
+    "productB_article_number": "",
+    "productB_pzn": "03086930",
+    "productB_product_number": "304432",
+    "productA_line": "Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864 Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 21G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665465_80",
+    "productA_article_number": "4665465",
+    "productA_pzn": "05466559",
+    "productA_product_number": "",
+    "productB_id": "_24",
+    "productB_article_number": "",
+    "productB_pzn": "07664080",
+    "productB_product_number": "301156",
+    "productA_line": "Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864 Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 21G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665643_81",
+    "productA_article_number": "4665643",
+    "productA_pzn": "04291448",
+    "productA_product_number": "",
+    "productB_id": "_22",
+    "productB_article_number": "",
+    "productB_pzn": "03087088",
+    "productB_product_number": "301155",
+    "productA_line": "Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864 Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 21G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665643_81",
+    "productA_article_number": "4665643",
+    "productA_pzn": "04291448",
+    "productA_product_number": "",
+    "productB_id": "_23",
+    "productB_article_number": "",
+    "productB_pzn": "03086930",
+    "productB_product_number": "304432",
+    "productA_line": "Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864 Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 21G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665643_81",
+    "productA_article_number": "4665643",
+    "productA_pzn": "04291448",
+    "productA_product_number": "",
+    "productB_id": "_24",
+    "productB_article_number": "",
+    "productB_pzn": "07664080",
+    "productB_product_number": "301156",
+    "productA_line": "Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864 Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 21G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665635_82",
+    "productA_article_number": "4665635",
+    "productA_pzn": "04291431",
+    "productA_product_number": "",
+    "productB_id": "_20",
+    "productB_article_number": "",
+    "productB_pzn": "18469068",
+    "productB_product_number": "303273",
+    "productA_line": "Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864 Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 23G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4665635_82",
+    "productA_article_number": "4665635",
+    "productA_pzn": "04291431",
+    "productA_product_number": "",
+    "productB_id": "_21",
+    "productB_article_number": "",
+    "productB_pzn": "03086976",
+    "productB_product_number": "300800",
+    "productA_line": "Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864 Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 23G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4670020S-01_88",
+    "productA_article_number": "4670020S-01",
+    "productA_pzn": "13353786",
+    "productA_product_number": "",
+    "productB_id": "_2",
+    "productB_article_number": "",
+    "productB_pzn": "04219646",
+    "productB_product_number": "305760",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.692,
+    "explanation": "Gauge 25G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4670020S-01_88",
+    "productA_article_number": "4670020S-01",
+    "productA_pzn": "13353786",
+    "productA_product_number": "",
+    "productB_id": "_3",
+    "productB_article_number": "",
+    "productB_pzn": "09235213",
+    "productB_product_number": "305891",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.692,
+    "explanation": "Gauge 25G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4670020S-01_88",
+    "productA_article_number": "4670020S-01",
+    "productA_pzn": "13353786",
+    "productA_product_number": "",
+    "productB_id": "_9",
+    "productB_article_number": "",
+    "productB_pzn": "08848161",
+    "productB_product_number": "305901",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie",
+    "confidence": 0.692,
+    "explanation": "Gauge 25G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "4670028S-01_92",
+    "productA_article_number": "4670028S-01",
+    "productA_pzn": "13353823",
+    "productA_product_number": "",
+    "productB_id": "_4",
+    "productB_article_number": "",
+    "productB_pzn": "04219617",
+    "productB_product_number": "305892",
+    "productA_line": "Sterican® Safety",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.692,
+    "explanation": "Gauge 23G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9180117B_108",
+    "productA_article_number": "9180117B",
+    "productA_pzn": "18746711",
+    "productA_product_number": "",
+    "productB_id": "_17",
+    "productB_article_number": "",
+    "productB_pzn": "01319169",
+    "productB_product_number": "300635",
+    "productA_line": "Sterican® Stumpf",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9180117B_108",
+    "productA_article_number": "9180117B",
+    "productA_pzn": "18746711",
+    "productA_product_number": "",
+    "productB_id": "_42",
+    "productB_article_number": "",
+    "productB_pzn": "18601639",
+    "productB_product_number": "303299",
+    "productA_line": "Sterican® Stumpf",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "9180117B_108",
+    "productA_article_number": "9180117B",
+    "productA_pzn": "18746711",
+    "productA_product_number": "",
+    "productB_id": "_45",
+    "productB_article_number": "",
+    "productB_pzn": "07664186",
+    "productB_product_number": "305502",
+    "productA_line": "Sterican® Stumpf",
+    "productB_line": "BD Plastipak™ Spritzen mit eingeschweißter Kanüle, minimierter Totraum, steril verpackt im Beutel zu 10 Stück*",
+    "confidence": 0.692,
+    "explanation": "Gauge 27G match; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.45
+    }
+  },
+  {
+    "productA_id": "931G08S-41_45",
+    "productA_article_number": "931G08S-41",
+    "productA_pzn": "07028639",
+    "productA_product_number": "",
+    "productB_id": "_43",
+    "productB_article_number": "",
+    "productB_pzn": "11652906",
+    "productB_product_number": "303177",
+    "productA_line": "Omnican® fine",
+    "productB_line": "BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt",
+    "confidence": 0.663,
+    "explanation": "Gauge 31G match; Length ~8.0mm / 12.7mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.53,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.431
+    }
+  },
+  {
+    "productA_id": "931G08S-41_45",
+    "productA_article_number": "931G08S-41",
+    "productA_pzn": "07028639",
+    "productA_product_number": "",
+    "productB_id": "_16",
+    "productB_article_number": "",
+    "productB_pzn": "03087148",
+    "productB_product_number": "304000",
+    "productA_line": "Omnican® fine",
+    "productB_line": "BD Microlance™ Injektionskanülen",
+    "confidence": 0.654,
+    "explanation": "Gauge 31G match; Length ~8.0mm / 13.0mm; Diameter match | Differences: product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 1.0
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.425
+    }
+  },
+  {
+    "productA_id": "4665600B_68",
+    "productA_article_number": "4665600B",
+    "productA_pzn": "18746450",
+    "productA_product_number": "",
+    "productB_id": "_4",
+    "productB_article_number": "",
+    "productB_pzn": "04219617",
+    "productB_product_number": "305892",
+    "productA_line": "Sterican®",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.638,
+    "explanation": "Gauge 23G match; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.41500000000000004
+    }
+  },
+  {
+    "productA_id": "4665635_82",
+    "productA_article_number": "4665635",
+    "productA_pzn": "04291431",
+    "productA_product_number": "",
+    "productB_id": "_4",
+    "productB_article_number": "",
+    "productB_pzn": "04219617",
+    "productB_product_number": "305892",
+    "productA_line": "Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864 Sterican® Einmalkanülen, gefertigt nach der DIN EN ISO-Norm 7864",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.638,
+    "explanation": "Gauge 23G match; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 1.0,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.41500000000000004
+    }
+  },
+  {
+    "productA_id": "931G08S-41_45",
+    "productA_article_number": "931G08S-41",
+    "productA_pzn": "07028639",
+    "productA_product_number": "",
+    "productB_id": "_0",
+    "productB_article_number": "",
+    "productB_pzn": "05012172",
+    "productB_product_number": "305771",
+    "productA_line": "Omnican® fine",
+    "productB_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+    "confidence": 0.6,
+    "explanation": "Gauge 31G match; Length ~8.0mm / 13.0mm; Diameter match | Differences: safety features differ, product line differs",
+    "match_details": {
+      "scores": {
+        "gauge": 0.5,
+        "length": 0.5,
+        "diameter": 1.0,
+        "safety": 0.3
+      },
+      "total_weight": 0.65,
+      "raw_score": 0.39
+    }
+  }
+]

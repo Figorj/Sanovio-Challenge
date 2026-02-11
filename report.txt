@@ -1,0 +1,108 @@
+PRODUCT MATCHING ANALYSIS REPORT
+================================================================================
+
+Total Matches: 147
+
+HIGH CONFIDENCE MATCHES (≥0.8)
+--------------------------------------------------------------------------------
+
+1. Confidence: 1.000
+   A: Sterican®  [Art: 4657853B, PZN: 18746384]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 03087125]
+   Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: product line differs
+
+2. Confidence: 1.000
+   A: Sterican®  [Art: 4657853B, PZN: 18746384]
+   B: BD Plastipak™ Spritzen mit aufgesetzter Kanüle, einzeln steril verpackt  [Art: N/A, PZN: 11612752]
+   Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: product line differs
+
+3. Confidence: 1.000
+   A: Sterican®  [Art: 4657543B, PZN: 18746510]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 07664080]
+   Gauge 21G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs
+
+4. Confidence: 1.000
+   A: Sterican®  [Art: 9186158B, PZN: 18746390]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 03086982]
+   Gauge 25G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs
+
+5. Confidence: 1.000
+   A: Sterican®  [Art: 4657527B, PZN: 18746527]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 03086930]
+   Gauge 21G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs
+
+6. Confidence: 1.000
+   A: Sterican®  [Art: 4665503B, PZN: 18746533]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 03087088]
+   Gauge 21G match; Length ~50.0mm / 50.0mm; Diameter match | Differences: product line differs
+
+7. Confidence: 1.000
+   A: Sterican®  [Art: 4657667B, PZN: 18746421]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 03086976]
+   Gauge 23G match; Length ~25.0mm / 25.0mm; Diameter match | Differences: product line differs
+
+8. Confidence: 1.000
+   A: Sterican®  [Art: 4666410B, PZN: 18746444]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 18469068]
+   Gauge 23G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs
+
+9. Confidence: 1.000
+   A: Sterican®  [Art: 4650034B, PZN: 18746674]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 18469074]
+   Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs
+
+10. Confidence: 1.000
+   A: Sterican®  [Art: 4650034B, PZN: 18746674]
+   B: BD Nokor™ Admix Kanülen mit Skalpellspitze  [Art: N/A, PZN: 07664128]
+   Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs
+
+11. Confidence: 1.000
+   A: Sterican®  [Art: 4650034B, PZN: 18746674]
+   B: BD Plastipak™ Spitzen mit BD Luer-Lok™-Ansatz und aufgesetzter Kanüle  [Art: N/A, PZN: 14352642]
+   Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs
+
+12. Confidence: 1.000
+   A: Sterican®  [Art: 4665120B, PZN: 18746680]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 18469074]
+   Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs
+
+13. Confidence: 1.000
+   A: Sterican®  [Art: 4665120B, PZN: 18746680]
+   B: BD Nokor™ Admix Kanülen mit Skalpellspitze  [Art: N/A, PZN: 07664128]
+   Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs
+
+14. Confidence: 1.000
+   A: Sterican®  [Art: 4665120B, PZN: 18746680]
+   B: BD Plastipak™ Spitzen mit BD Luer-Lok™-Ansatz und aufgesetzter Kanüle  [Art: N/A, PZN: 14352642]
+   Gauge 18G match; Length ~40.0mm / 40.0mm; Diameter match | Differences: product line differs
+
+15. Confidence: 1.000
+   A: Sterican®  [Art: 4667123B, PZN: 18746697]
+   B: BD Microlance™ Injektionskanülen  [Art: N/A, PZN: 18469105]
+   Gauge 18G match; Length ~50.0mm / 50.0mm; Diameter match | Differences: product line differs
+
+16. Confidence: 1.000
+   A: Sterican® Safety  [Art: 4670002S-01, PZN: 13353705]
+   B: BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie  [Art: N/A, PZN: 05012172]
+   Gauge 30G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: product line differs
+
+17. Confidence: 1.000
+   A: Sterican® Safety  [Art: 4670005S-01, PZN: 13353734]
+   B: BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie  [Art: N/A, PZN: 05012031]
+   Gauge 27G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: product line differs
+
+18. Confidence: 1.000
+   A: Sterican® Safety  [Art: 4670005S-01, PZN: 13353734]
+   B: BD SafetyGlide™ Sicherheitsinjektionssystem  [Art: N/A, PZN: 02514909]
+   Gauge 27G match; Length ~13.0mm / 13.0mm; Diameter match | Differences: product line differs
+
+19. Confidence: 1.000
+   A: Sterican® Safety  [Art: 4670012S-01, PZN: 13353757]
+   B: BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie  [Art: N/A, PZN: 04219646]
+   Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: product line differs
+
+20. Confidence: 1.000
+   A: Sterican® Safety  [Art: 4670012S-01, PZN: 13353757]
+   B: BD SafetyGlide™ Sicherheitsinjektionskanülen mit Activation-Assist™-Technologie  [Art: N/A, PZN: 08848161]
+   Gauge 25G match; Length ~16.0mm / 16.0mm; Diameter match | Differences: product line differs
+
